@@ -1,3 +1,4 @@
+/* Reset */
 *,
 ::after,
 ::before {
@@ -6,14 +7,25 @@
   box-sizing: border-box;
 }
 
+/* Body */
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #1e293b, #0f172a);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+
+/* Main Card */
 .section-center {
-  margin: 5rem auto;
-  max-width: 32rem;
-  background: #fff;
-  border-radius: 12px;
+  width: 95%;
+  max-width: 500px;
+  background: #1e293b;
   padding: 2rem;
-  position: relative;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  border-radius: 20px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
   transition: 0.3s ease;
 }
 
@@ -21,34 +33,16 @@
   transform: translateY(-5px);
 }
 
-body {
-  font-family: "Poppins", sans-serif;
-  background: #f4f6f9;
-  font-weight: 400;
-  line-height: 1.5;
-  color: #222;
-  margin: 0;
-}
-
+/* Buttons Global */
 button {
-  background: #2563eb;
-  color: white;
-  border: none;
-  padding: 8px 14px;
-  border-radius: 6px;
   cursor: pointer;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  font-weight: 500;
   transition: 0.3s;
 }
 
 button:hover {
-  opacity: 0.9;
-}
-@media (max-width: 768px) {
-  .items {
-    width: 100%;
-  }
-
-  .item {
-    width: 100%;
-  }
+  opacity: 0.85;
 }

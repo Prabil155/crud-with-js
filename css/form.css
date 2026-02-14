@@ -1,48 +1,44 @@
 form h2 {
   text-align: center;
   margin-bottom: 1.5rem;
-  text-transform: capitalize;
-  font-weight: normal;
+  font-weight: 600;
+  font-size: 1.6rem;
+  color: #f1f5f9;
 }
 
+/* Form Layout */
 .form-control {
-  display: grid;
-  grid-template-columns: 1fr 100px;
+  display: flex;
+  gap: 10px;
 }
 
+/* Input */
 .form-input {
-  width: 100%;
-  padding: 0.5rem 0.75rem;
-  border: 1px solid #ddd;
-  border-radius: 8px 0 0 8px;
+  flex: 1;
+  padding: 0.6rem 0.75rem;
+  border-radius: 10px;
+  border: none;
   outline: none;
+  background: #334155;
+  color: #fff;
   transition: 0.3s;
-}
-
-.form-input:focus {
-  border-color: #2563eb;
 }
 
 .form-input::placeholder {
-  color: #aaa;
+  color: #94a3b8;
 }
 
+.form-input:focus {
+  background: #475569;
+}
+
+/* Add Button */
 .form-control .btn {
-  cursor: pointer;
-  color: #fff;
-  background: #2563eb;
-  border: none;
-  border-radius: 0 8px 8px 0;
-  padding: 0.5rem 0.75rem;
-  transition: 0.3s;
+  background: #3b82f6;
+  color: white;
+  border-radius: 10px;
 }
 
 .form-control .btn:hover {
-  background: #1e40af;
-}
-
-form h2 {
-  font-weight: 600;
-  font-size: 1.5rem;
-  color: #111;
+  background: #2563eb;
 }

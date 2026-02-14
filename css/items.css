@@ -1,17 +1,58 @@
 .items {
   margin-top: 2rem;
-  display: grid;
-  row-gap: 1rem;
 }
+
 .item {
-  background: white;
-  padding: 15px;
+  background: #334155;
+  padding: 0.8rem 1rem;
   border-radius: 12px;
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
-  margin-bottom: 15px;
+  margin-bottom: 0.8rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
   transition: 0.3s ease;
 }
 
 .item:hover {
-  transform: translateY(-5px);
+  background: #475569;
+  transform: scale(1.02);
+}
+
+.item p {
+  margin: 0;
+  color: #f1f5f9;
+  font-weight: 500;
+}
+
+/* Edit & Delete buttons */
+.edit-btn {
+  background: #22c55e;
+  margin-right: 5px;
+}
+
+.delete-btn {
+  background: #ef4444;
+}
+
+.btn-container {
+  display: flex;
+  gap: 8px;
+}
+
+.edit-btn,
+.delete-btn {
+  width: 35px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+}
+
+.edit-btn {
+  background: #22c55e;
+}
+
+.delete-btn {
+  background: #ef4444;
 }
